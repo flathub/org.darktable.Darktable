@@ -514,7 +514,8 @@
                 "-DCMAKE_BUILD_TYPE=Release",
                 "-Donnxruntime_CMAKE_DEPS_MIRROR_DIR=../../external-deps",
                 "-Donnxruntime_BUILD_SHARED_LIB=ON",
-                "-Donnxruntime_BUILD_UNIT_TESTS=OFF"
+                "-Donnxruntime_BUILD_UNIT_TESTS=OFF",
+                "--compile-no-warning-as-error"
             ],
             "sources": [
                 {
