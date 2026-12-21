@@ -289,8 +289,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/AcademySoftwareFoundation/openexr/archive/refs/tags/v3.5.4.tar.gz",
-                    "sha256": "cedafe3171176d20baea4e887ceacc74cbe3a5a06fbb30d9f0a394a4416e5f7b",
+                    "url": "https://github.com/AcademySoftwareFoundation/openexr/archive/refs/tags/v3.5.5.tar.gz",
+                    "sha256": "c31d62f76cec06f738d4521f4062b51977e3cf6fb2644a1d505de3d291d78e2d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 13289,
@@ -349,8 +349,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.49/GraphicsMagick-1.3.49.tar.xz",
-                    "sha256": "7efa070dc31116b4315061b39f84bc7181e8b060bf61214ec9af851131af9c81",
+                    "url": "https://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.50/GraphicsMagick-1.3.50.tar.xz",
+                    "sha256": "86d0e17c428ca8fbd7a313879831a2d3cd8f62ff436ab906fdec0b9b83a13d8f",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1248,
@@ -624,8 +624,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2.tar.xz",
-                    "sha256": "d2da92c670401d350b576431f21e58bee40348e1f5078201a8a1b8c270585834",
+                    "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz",
+                    "sha256": "9d97cf3c3adf260efd71cc79cea9ac066c6d8395e967eba64ccf20a0e32731af",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/darktable-org/darktable/releases/latest",
