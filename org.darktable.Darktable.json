@@ -375,13 +375,14 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://gmic.eu/files/source/gmic_4.0.5.tar.gz",
-                    "sha256": "c6771c48693ed615b2e85d1db7a9626358d4606eb2c75dcf009b2924f396da59",
+                    "dest-filename": "gmic.tar.gz",
+                    "url": "https://gmic.eu/get_file.php?file=source/gmic_4.1.1.tar.gz",
+                    "sha256": "75edac80b2ea682612fb59f746f27a699e63ea478a0ab4cc35548922508a53cc",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10217,
                         "stable-only": true,
-                        "url-template": "https://gmic.eu/files/source/gmic_$version.tar.gz"
+                        "url-template": "https://gmic.eu/get_file.php?file=source/gmic_$version.tar.gz"
                     }
                 }
             ]
